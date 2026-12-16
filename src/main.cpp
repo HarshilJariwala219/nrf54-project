@@ -7,6 +7,7 @@ void setup()
     Serial.begin(115200);
     analogReadResolution(10);
 }
+// Updated my nRF54 project using VS Codegit status
 
 void loop()
 {
