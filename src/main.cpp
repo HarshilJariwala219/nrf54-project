@@ -8,6 +8,7 @@ void setup()
     analogReadResolution(10);
 }
 // Updated my nRF54 project using VS Codegit status
+// Developing sensor functionality in feature-sensor branch
 
 void loop()
 {
